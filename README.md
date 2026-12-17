@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| Student | `Sidra Rani` &nbsp;(TRN-ID: `TRN-ID -000490`) |
-| GitHub | `https://github.com/<your-username>/<your-repo>` |
+| Student | Sidra Rani (TRN-ID: TRN-000490) |
+| GitHub | https://github.com/sidra38763-arch/module8-ai-backend |
 
 A secure, reliable FastAPI backend where users upload documents, ask questions answered **from those documents**
 by an AI provider, stream answers, manage history, and generate reports in the background.
